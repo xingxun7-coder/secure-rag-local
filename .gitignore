@@ -1,0 +1,31 @@
+# 向量库（体积大、含处理痕迹，不能传）
+chroma_db/
+
+# 数据文件（防误传PDF，哪怕脱敏也不行）
+data/*.pdf
+# 例外：仅放行合成示例 PDF，保证 clone 后开箱即跑（切勿放真实文档）
+!data/sample.pdf
+
+# 日志文件（含查询记录，脱敏后也不传）
+audit.log
+
+# Python缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# 环境配置（防泄露密钥）
+.env
+
+# 虚拟环境
+venv/
+.venv/
+
+# 离线依赖包（体积大，不需要传）
+wheels/
+
+# 系统文件
+.DS_Store
+*.egg-info/
+dist/
+build/
